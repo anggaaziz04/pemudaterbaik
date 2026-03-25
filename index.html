@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kebiasaan Baik untuk Pemuda – Bangun kebiasaan positif, bentuk mindset sukses, dan tingkatkan produktivitas harianmu mulai hari ini." />
+  <title>Kebiasaan Baik untuk Pemuda</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       LOADING SCREEN
+  ═══════════════════════════════════════ -->
+  <div id="loading-screen">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <div class="loader-icon">✦</div>
+        <span>Kebiasaan Baik</span>
+      </div>
+      <div class="loader-spinner">
+        <div class="spinner-ring"></div>
+        <div class="spinner-ring ring-2"></div>
+        <div class="spinner-ring ring-3"></div>
+      </div>
+      <p class="loader-tagline">Memuat pengalaman terbaikmu…</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       CUSTOM CURSOR
+  ═══════════════════════════════════════ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-outline"></div>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Kebiasaan<span class="logo-accent">Baik</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#highlights" class="nav-link">Keunggulan</a></li>
+        <li><a href="#habits" class="nav-link">Kebiasaan</a></li>
+        <li><a href="#tracker" class="nav-link">Tracker</a></li>
+        <li><a href="#tips" class="nav-link">Tips</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
+          <span class="theme-icon sun">☀</span>
+          <span class="theme-icon moon">🌙</span>
+          <div class="theme-pill"></div>
+        </button>
+        <a href="#tracker" class="btn btn-primary btn-sm">Mulai Sekarang</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════ -->
+  <section id="hero">
+    <!-- Animated bg blobs -->
+    <div class="hero-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Floating particles -->
+    <div class="hero-particles" id="hero-particles"></div>
+
+    <!-- Grid overlay -->
+    <div class="hero-grid"></div>
+
+    <div class="hero-container">
+      <div class="hero-badge reveal-badge">
+        <span class="badge-dot"></span>
+        <span>Untuk Generasi Pemenang 🚀</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="word-reveal">Bangun</span>
+        <span class="word-reveal word-accent">Kebiasaan</span>
+        <span class="word-reveal">Terbaik</span>
+        <br />
+        <span class="word-reveal">Mulai</span>
+        <span class="word-reveal word-gradient">Hari Ini</span>
+      </h1>
+
+      <p class="hero-sub reveal-sub">
+        Kebiasaan kecil yang dilakukan setiap hari menciptakan perubahan besar dalam hidupmu.<br />
+        Bergabunglah dengan ribuan pemuda yang membangun masa depan mereka, satu kebiasaan sekaligus.
+      </p>
+
+      <div class="hero-cta reveal-cta">
+        <a href="#tracker" class="btn btn-primary btn-lg">
+          <span>Mulai Sekarang</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#habits" class="btn btn-ghost btn-lg">
+          <span>Pelajari Lebih</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-stats reveal-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="10000">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Pemuda Aktif</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="21">0</span>
+          <span class="stat-suffix"> Hari</span>
+          <span class="stat-label">Membentuk Kebiasaan</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="95">0</span>
+          <span class="stat-suffix">%</span>
+          <span class="stat-label">Lebih Produktif</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HIGHLIGHTS SECTION
+  ═══════════════════════════════════════ -->
+  <section id="highlights">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Mengapa Penting?</span>
+        <h2 class="section-title">Keunggulan yang Akan Kamu Rasakan</h2>
+        <p class="section-sub">Tiga pilar utama yang akan mengubah cara kamu menjalani hidup</p>
+      </div>
+
+      <div class="highlights-grid">
+        <div class="highlight-card scroll-reveal">
+          <div class="card-bg-image" style="background-image: url('https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=800&auto=format&fit=crop');"></div>
+          <div class="card-content-wrap">
+            <div class="highlight-icon">
+              <div class="icon-bg">🎯</div>
+            </div>
+            <h3>Meningkatkan Disiplin</h3>
+            <p>Bangun kedisiplinan melalui rutinitas yang terstruktur. Setiap kebiasaan kecil adalah latihan untuk menguatkan otot mentalmu.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="highlight-card scroll-reveal" style="--delay: 0.15s">
+          <div class="card-bg-image" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop');"></div>
+          <div class="card-content-wrap">
+            <div class="highlight-icon">
+              <div class="icon-bg">🧠</div>
+            </div>
+            <h3>Membentuk Mindset Sukses</h3>
+            <p>Pola pikir yang positif lahir dari tindakan yang konsisten. Investasi terbaikmu adalah pada dirimu sendiri setiap hari.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="highlight-card scroll-reveal" style="--delay: 0.3s">
+          <div class="card-bg-image" style="background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=800&auto=format&fit=crop');"></div>
+          <div class="card-content-wrap">
+            <div class="highlight-icon">
+              <div class="icon-bg">⚡</div>
+            </div>
+            <h3>Produktivitas Harian</h3>
+            <p>Capai lebih banyak hal dalam waktu yang sama dengan sistem produktivitas yang telah terbukti efektif secara ilmiah.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HABITS CARDS SECTION
+  ═══════════════════════════════════════ -->
+  <section id="habits">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Kebiasaan Utama</span>
+        <h2 class="section-title">8 Kebiasaan Baik yang Wajib Kamu Mulai</h2>
+        <p class="section-sub">Dipilih berdasarkan riset ilmiah dan praktik terbaik dari para pemuda sukses di seluruh dunia</p>
+      </div>
+
+      <div class="habits-grid">
+        <div class="habit-card scroll-reveal" style="--delay: 0s">
+          <div class="habit-card-inner">
+            <div class="habit-icon">🌅</div>
+            <div class="habit-num">01</div>
+            <h3>Bangun Pagi</h3>
+            <p>Mulai harimu sebelum matahari terbit. Golden hour untuk produktivitas, refleksi, dan perencanaan terbaik hidupmu.</p>
+            <div class="habit-tags"><span>Disiplin</span><span>Mindset</span></div>
+          </div>
+          <div class="habit-glow"></div>
+        </div>
+
+        <div class="habit-card scroll-reveal" style="--delay: 0.1s">
+          <div class="habit-card-inner">
+            <div class="habit-icon">📚</div>
+            <div class="habit-num">02</div>
+            <h3>Membaca 20 Menit</h3>
+            <p>Buku adalah investasi terbaik. Hanya 20 menit per hari bisa menyelesaikan lebih dari 20 buku dalam setahun.</p>
+            <div class="habit-tags"><span>Pengetahuan</span><span>Fokus</span></div>
+          </div>
+          <div class="habit-glow"></div>
+        </div>
+
+        <div class="habit-card scroll-reveal" style="--delay: 0.2s">
+          <div class="habit-card-inner">
+            <div class="habit-icon">🏃</div>
+            <div class="habit-num">03</div>
+            <h3>Olahraga Rutin</h3>
+            <p>Tubuh sehat, pikiran sehat. Aktivitas fisik 30 menit sehari meningkatkan mood, energi, dan kemampuan kognitif.</p>
+            <div class="habit-tags"><span>Sehat</span><span>Energi</span></div>
+          </div>
+          <div class="habit-glow"></div>
+        </div>
+
+        <div class="habit-card scroll-reveal" style="--delay: 0.3s">
+          <div class="habit-card-inner">
+            <div class="habit-icon">💧</div>
+            <div class="habit-num">04</div>
+            <h3>Minum Air Cukup</h3>
+            <p>8 gelas air per hari menjaga konsentrasi, metabolisme, dan vitalitas tubuhmu sepanjang hari tanpa henti.</p>
+            <div class="habit-tags"><span>Kesehatan</span><span>Vitalitas</span></div>
+          </div>
+          <div class="habit-glow"></div>
+        </div>
+
+        <div class="habit-card scroll-reveal" style="--delay: 0.4s">
+          <div class="habit-card-inner">
+            <div class="habit-icon">📝</div>
+            <div class="habit-num">05</div>
+            <h3>Journaling Harian</h3>
+            <p>Tulis pikiran, rasa syukur, dan targetmu setiap hari. Journaling memperkuat fokus dan kejelasan tujuan hidupmu.</p>
+            <div class="habit-tags"><span>Refleksi</span><span>Tujuan</span></div>
+          </div>
+          <div class="habit-glow"></div>
+        </div>
+
+        <div class="habit-card scroll-reveal" style="--delay: 0.5s">
+          <div class="habit-card-inner">
+            <div class="habit-icon">🎧</div>
+            <div class="habit-num">06</div>
+            <h3>Digital Detox</h3>
+            <p>Kurangi screen time yang tidak produktif. Gunakan waktumu untuk aktivitas bermakna yang membangun potensimu.</p>
+            <div class="habit-tags"><span>Fokus</span><span>Ketenangan</span></div>
+          </div>
+          <div class="habit-glow"></div>
+        </div>
+
+        <div class="habit-card scroll-reveal" style="--delay: 0.6s">
+          <div class="habit-card-inner">
+            <div class="habit-icon">🌙</div>
+            <div class="habit-num">07</div>
+            <h3>Tidur Berkualitas</h3>
+            <p>7-8 jam tidur yang berkualitas adalah fundasi dari segalanya. Restorasi otak dan tubuhmu terjadi saat kamu tidur.</p>
+            <div class="habit-tags"><span>Kesehatan</span><span>Restorasi</span></div>
+          </div>
+          <div class="habit-glow"></div>
+        </div>
+
+        <div class="habit-card scroll-reveal" style="--delay: 0.7s">
+          <div class="habit-card-inner">
+            <div class="habit-icon">🤝</div>
+            <div class="habit-num">08</div>
+            <h3>Bergaul Positif</h3>
+            <p>Kamu adalah rata-rata dari 5 orang terdekatmu. Pilih lingkungan yang mendorong pertumbuhanmu ke arah yang lebih baik.</p>
+            <div class="habit-tags"><span>Sosial</span><span>Motivasi</span></div>
+          </div>
+          <div class="habit-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       HABIT TRACKER SECTION
+  ═══════════════════════════════════════ -->
+  <section id="tracker">
+    <div class="tracker-bg">
+      <div class="tracker-blob tb-1"></div>
+      <div class="tracker-blob tb-2"></div>
+    </div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fitur Unggulan</span>
+        <h2 class="section-title">Habit Tracker Harian</h2>
+        <p class="section-sub">Centang kebiasaanmu hari ini dan pantau progresmu secara real-time</p>
+      </div>
+
+      <div class="tracker-wrapper scroll-reveal">
+        <div class="tracker-card glass-card">
+          <div class="tracker-header">
+            <div class="tracker-date" id="tracker-date"></div>
+            <div class="tracker-progress-label">
+              <span id="progress-text">Semangat, kamu bisa!</span>
+              <span id="progress-percent">0%</span>
+            </div>
+          </div>
+
+          <div class="tracker-progress-bar">
+            <div class="tracker-progress-fill" id="progress-fill"></div>
+          </div>
+
+          <div class="tracker-items" id="tracker-items">
+            <div class="tracker-item" data-habit="Bangun pagi sebelum jam 6">
+              <label class="custom-checkbox">
+                <input type="checkbox" />
+                <span class="checkmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+              </label>
+              <div class="tracker-item-content">
+                <span class="tracker-item-icon">🌅</span>
+                <span class="tracker-item-text">Bangun pagi sebelum jam 6</span>
+              </div>
+              <div class="tracker-item-badge">+10 pts</div>
+            </div>
+
+            <div class="tracker-item" data-habit="Membaca buku 20 menit">
+              <label class="custom-checkbox">
+                <input type="checkbox" />
+                <span class="checkmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+              </label>
+              <div class="tracker-item-content">
+                <span class="tracker-item-icon">📚</span>
+                <span class="tracker-item-text">Membaca buku 20 menit</span>
+              </div>
+              <div class="tracker-item-badge">+10 pts</div>
+            </div>
+
+            <div class="tracker-item" data-habit="Olahraga / jalan kaki">
+              <label class="custom-checkbox">
+                <input type="checkbox" />
+                <span class="checkmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+              </label>
+              <div class="tracker-item-content">
+                <span class="tracker-item-icon">🏃</span>
+                <span class="tracker-item-text">Olahraga / jalan kaki</span>
+              </div>
+              <div class="tracker-item-badge">+10 pts</div>
+            </div>
+
+            <div class="tracker-item" data-habit="Minum 8 gelas air">
+              <label class="custom-checkbox">
+                <input type="checkbox" />
+                <span class="checkmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+              </label>
+              <div class="tracker-item-content">
+                <span class="tracker-item-icon">💧</span>
+                <span class="tracker-item-text">Minum 8 gelas air</span>
+              </div>
+              <div class="tracker-item-badge">+10 pts</div>
+            </div>
+
+            <div class="tracker-item" data-habit="Journaling / menulis refleksi">
+              <label class="custom-checkbox">
+                <input type="checkbox" />
+                <span class="checkmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+              </label>
+              <div class="tracker-item-content">
+                <span class="tracker-item-icon">📝</span>
+                <span class="tracker-item-text">Journaling / menulis refleksi</span>
+              </div>
+              <div class="tracker-item-badge">+10 pts</div>
+            </div>
+
+            <div class="tracker-item" data-habit="Kurangi screen time">
+              <label class="custom-checkbox">
+                <input type="checkbox" />
+                <span class="checkmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+              </label>
+              <div class="tracker-item-content">
+                <span class="tracker-item-icon">🎧</span>
+                <span class="tracker-item-text">Kurangi screen time</span>
+              </div>
+              <div class="tracker-item-badge">+10 pts</div>
+            </div>
+
+            <div class="tracker-item" data-habit="Tidur sebelum jam 11 malam">
+              <label class="custom-checkbox">
+                <input type="checkbox" />
+                <span class="checkmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+              </label>
+              <div class="tracker-item-content">
+                <span class="tracker-item-icon">🌙</span>
+                <span class="tracker-item-text">Tidur sebelum jam 11 malam</span>
+              </div>
+              <div class="tracker-item-badge">+10 pts</div>
+            </div>
+
+            <div class="tracker-item" data-habit="Melakukan kebaikan untuk orang lain">
+              <label class="custom-checkbox">
+                <input type="checkbox" />
+                <span class="checkmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+              </label>
+              <div class="tracker-item-content">
+                <span class="tracker-item-icon">🤝</span>
+                <span class="tracker-item-text">Melakukan kebaikan untuk orang lain</span>
+              </div>
+              <div class="tracker-item-badge">+10 pts</div>
+            </div>
+          </div>
+
+          <div class="tracker-footer">
+            <div class="tracker-total-pts">
+              <span>Total Hari Ini:</span>
+              <span id="total-pts" class="pts-badge">0 pts</span>
+            </div>
+            <button class="btn btn-primary" id="reset-tracker">Reset Hari Ini</button>
+          </div>
+        </div>
+
+        <div class="tracker-sidebar">
+          <div class="tracker-weekly glass-card">
+            <h3>Streak Mingguan 🔥</h3>
+            <div class="weekly-days">
+              <div class="day-item" data-day="Sen"><span>Sen</span><div class="day-dot active"></div></div>
+              <div class="day-item" data-day="Sel"><span>Sel</span><div class="day-dot active"></div></div>
+              <div class="day-item" data-day="Rab"><span>Rab</span><div class="day-dot active"></div></div>
+              <div class="day-item" data-day="Kam"><span>Kam</span><div class="day-dot"></div></div>
+              <div class="day-item" data-day="Jum"><span>Jum</span><div class="day-dot"></div></div>
+              <div class="day-item" data-day="Sab"><span>Sab</span><div class="day-dot"></div></div>
+              <div class="day-item" data-day="Min"><span>Min</span><div class="day-dot"></div></div>
+            </div>
+            <p class="streak-info">🔥 Streak 3 hari berturut-turut!</p>
+          </div>
+
+          <div class="tracker-quote glass-card">
+            <div class="quote-icon">"</div>
+            <p id="motivational-quote">Perjalanan seribu mil dimulai dari satu langkah kecil.</p>
+            <span class="quote-author">– Lao Tzu</span>
+          </div>
+
+          <div class="tracker-achievement glass-card">
+            <h3>Pencapaian 🏆</h3>
+            <div class="achievement-list">
+              <div class="achievement-item unlocked">
+                <span>⭐</span><span>Pemula Hebat</span>
+              </div>
+              <div class="achievement-item unlocked">
+                <span>🔥</span><span>3 Hari Beruntun</span>
+              </div>
+              <div class="achievement-item">
+                <span>💎</span><span>7 Hari Penuh</span>
+              </div>
+              <div class="achievement-item">
+                <span>👑</span><span>21 Hari Master</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Confetti container -->
+    <div id="confetti-container"></div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TIPS SECTION
+  ═══════════════════════════════════════ -->
+  <section id="tips">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pro Tips</span>
+        <h2 class="section-title">Tips Membangun Kebiasaan</h2>
+        <p class="section-sub">Strategi sains-based yang terbukti ampuh dari para ahli perilaku manusia</p>
+      </div>
+
+      <div class="tips-list">
+        <div class="tip-card scroll-reveal">
+          <div class="tip-number">01</div>
+          <div class="tip-content">
+            <div class="tip-icon-wrap">🔗</div>
+            <div class="tip-text">
+              <h3>Habit Stacking</h3>
+              <p>Tempelkan kebiasaan baru pada kebiasaan lama yang sudah ada. "Setelah sarapan, saya akan membaca 10 halaman buku." Ini cara paling efektif untuk membentuk kebiasaan baru.</p>
+            </div>
+          </div>
+          <div class="tip-border-glow"></div>
+        </div>
+
+        <div class="tip-card scroll-reveal" style="--delay: 0.1s">
+          <div class="tip-number">02</div>
+          <div class="tip-content">
+            <div class="tip-icon-wrap">🐜</div>
+            <div class="tip-text">
+              <h3>Mulai dari Sangat Kecil</h3>
+              <p>Jangan langsung memaksakan diri. Mulai dengan kebiasaan 2 menit saja. Olahraga 2 menit lebih baik dari tidak sama sekali dan akan berkembang secara alami.</p>
+            </div>
+          </div>
+          <div class="tip-border-glow"></div>
+        </div>
+
+        <div class="tip-card scroll-reveal" style="--delay: 0.2s">
+          <div class="tip-number">03</div>
+          <div class="tip-content">
+            <div class="tip-icon-wrap">🌍</div>
+            <div class="tip-text">
+              <h3>Desain Lingkunganmu</h3>
+              <p>Jadikan kebiasaan baik mudah dilakukan dan kebiasaan buruk sulit dilakukan. Letakkan buku di meja, sembunyikan smartphone, siapkan pakaian olahraga dari malam.</p>
+            </div>
+          </div>
+          <div class="tip-border-glow"></div>
+        </div>
+
+        <div class="tip-card scroll-reveal" style="--delay: 0.3s">
+          <div class="tip-number">04</div>
+          <div class="tip-content">
+            <div class="tip-icon-wrap">🎉</div>
+            <div class="tip-text">
+              <h3>Rayakan Kemajuan Kecil</h3>
+              <p>Berikan reward pada dirimu sendiri setelah menyelesaikan kebiasaan. Otak manusia dirancang untuk mencari reward; manfaatkan ini untuk membangun loop kebiasaan.</p>
+            </div>
+          </div>
+          <div class="tip-border-glow"></div>
+        </div>
+
+        <div class="tip-card scroll-reveal" style="--delay: 0.4s">
+          <div class="tip-number">05</div>
+          <div class="tip-content">
+            <div class="tip-icon-wrap">📊</div>
+            <div class="tip-text">
+              <h3>Lacak Progresmu</h3>
+              <p>Gunakan tracker untuk memvisualisasikan kemajuanmu. "Never break the chain" – prinsip Jerry Seinfeld yang terbukti menjaga konsistensi lebih lama.</p>
+            </div>
+          </div>
+          <div class="tip-border-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS SECTION
+  ═══════════════════════════════════════ -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimoni</span>
+        <h2 class="section-title">Cerita dari Sesama Pemuda</h2>
+        <p class="section-sub">Mereka sudah membuktikannya. Sekarang giliranmu!</p>
+      </div>
+
+      <div class="testimonial-slider-wrapper">
+        <div class="testimonial-slider" id="testimonial-slider">
+          <div class="testimonial-card active">
+            <div class="testimonial-quote-icon">"</div>
+            <p>"Setelah 21 hari menggunakan habit tracker ini, produktivitas kuliah saya meningkat drastis. Nilai IPK naik dari 3.2 ke 3.8. Tidak menyangka kebiasaan kecil bisa berdampak sebesar ini!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar av-1">RD</div>
+              <div class="author-info">
+                <strong>Rizki Dharma</strong>
+                <span>Mahasiswa Teknik, UGM</span>
+              </div>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote-icon">"</div>
+            <p>"Dulu saya susah bangun pagi dan selalu merasa kurang produktif. Sekarang setelah 2 bulan, saya sudah terbiasa bangun jam 5, olahraga, dan menulis journal. Hidupku berubah 180 derajat!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar av-2">SF</div>
+              <div class="author-info">
+                <strong>Sarah Fitri</strong>
+                <span>Content Creator, Jakarta</span>
+              </div>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote-icon">"</div>
+            <p>"Website ini simple tapi powerful. Kebiasaan membaca 20 menit sehari sudah mengubah caraku berpikir tentang karir dan masa depan. Terima kasih sudah membuatku sadar betapa pentingnya konsistensi!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar av-3">MA</div>
+              <div class="author-info">
+                <strong>Muhammad Arif</strong>
+                <span>Pelajar SMA, Bandung</span>
+              </div>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote-icon">"</div>
+            <p>"Fitur habit tracker-nya sangat memotivasi! Melihat progress bar terisi setiap hari bikin saya semangat untuk terus menjaga streak. Sudah 45 hari beruntun dan tidak mau berhenti!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar av-4">DP</div>
+              <div class="author-info">
+                <strong>Dina Pratiwi</strong>
+                <span>Fresh Graduate, Surabaya</span>
+              </div>
+              <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn prev-btn" id="prev-btn" aria-label="Previous">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="slider-dots" id="slider-dots">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+          <button class="slider-btn next-btn" id="next-btn" aria-label="Next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CTA FINAL SECTION
+  ═══════════════════════════════════════ -->
+  <section id="cta-final">
+    <div class="cta-bg">
+      <div class="cta-blob cb-1"></div>
+      <div class="cta-blob cb-2"></div>
+      <div class="cta-grid"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content scroll-reveal">
+        <div class="cta-badge">
+          <span>🚀 Mulai Perjalananmu</span>
+        </div>
+        <h2 class="cta-title">Satu Langkah Kecil<br /><span class="gradient-text">Mengubah Segalanya</span></h2>
+        <p class="cta-sub">Jangan tunggu momen sempurna. Mulailah hari ini, mulailah dari yang kecil, dan saksikan dirimu bertumbuh menjadi sosok terbaik yang pernah kamu bayangkan.</p>
+        <div class="cta-actions">
+          <a href="#tracker" class="btn btn-white btn-xl pulse-btn">
+            <span>🎯 Mulai Tracker Sekarang</span>
+          </a>
+          <p class="cta-note">Gratis selamanya · Tidak perlu daftar · Mulai dalam 10 detik</p>
+        </div>
+        <div class="cta-social-proof">
+          <div class="avatar-stack">
+            <div class="av-s" style="background: #6366f1;">R</div>
+            <div class="av-s" style="background: #8b5cf6;">S</div>
+            <div class="av-s" style="background: #06b6d4;">M</div>
+            <div class="av-s" style="background: #10b981;">D</div>
+            <div class="av-s" style="background: #f59e0b;">A</div>
+          </div>
+          <span>+10.000 pemuda sudah bergabung hari ini</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">Kebiasaan<span class="logo-accent">Baik</span></span>
+          </a>
+          <p>Membangun generasi muda yang disiplin, produktif, dan penuh semangat untuk mencapai potensi terbaiknya.</p>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#highlights">Keunggulan</a></li>
+            <li><a href="#habits">8 Kebiasaan</a></li>
+            <li><a href="#tracker">Habit Tracker</a></li>
+            <li><a href="#tips">Pro Tips</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Ikuti Kami</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Kebiasaan Baik untuk Pemuda. Dibuat dengan ❤️ untuk generasi pemenang.</p>
+        <p>Desain oleh Aditya Alfandy</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
